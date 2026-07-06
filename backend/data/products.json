@@ -1,0 +1,31 @@
+[
+  { "id": "top-001", "name": "Ribbed Turtleneck", "category": "top", "shape": "tee", "color": "Ink Black", "colorHex": "#1B1A1F", "price": 48, "occasion": ["casual", "business"], "description": "A close-knit turtleneck in brushed cotton." },
+  { "id": "top-002", "name": "Oxford Poplin Shirt", "category": "top", "shape": "shirt", "color": "Bone White", "colorHex": "#EDE7DD", "price": 62, "occasion": ["business", "formal"], "description": "Crisp poplin with a structured collar." },
+  { "id": "top-003", "name": "Rust Silk Blouse", "category": "top", "shape": "blouse", "color": "Rust", "colorHex": "#A6462E", "price": 74, "occasion": ["party", "business"], "description": "Fluid silk blouse with a soft drape." },
+  { "id": "top-004", "name": "Sage Linen Tee", "category": "top", "shape": "tee", "color": "Sage", "colorHex": "#7C8B6F", "price": 34, "occasion": ["casual", "sport"], "description": "Breathable linen-cotton tee for warm days." },
+
+  { "id": "bottom-001", "name": "Charcoal Tailored Trousers", "category": "bottom", "shape": "trousers", "color": "Charcoal", "colorHex": "#2E2C31", "price": 88, "occasion": ["business", "formal"], "description": "Slim-tapered trousers with a clean crease." },
+  { "id": "bottom-002", "name": "Indigo Straight Denim", "category": "bottom", "shape": "jeans", "color": "Indigo", "colorHex": "#3B4A6B", "price": 66, "occasion": ["casual"], "description": "Rigid selvedge denim, straight through the leg." },
+  { "id": "bottom-003", "name": "Bone Pleated Skirt", "category": "bottom", "shape": "skirt", "color": "Bone White", "colorHex": "#EDE7DD", "price": 58, "occasion": ["party", "business"], "description": "Knife-pleated midi skirt that moves with you." },
+
+  { "id": "dress-001", "name": "Rust Wrap Dress", "category": "dress", "shape": "dress", "color": "Rust", "colorHex": "#A6462E", "price": 96, "occasion": ["party", "business"], "description": "A wrap silhouette in warm rust jersey." },
+  { "id": "dress-002", "name": "Ink Slip Dress", "category": "dress", "shape": "dress", "color": "Ink Black", "colorHex": "#1B1A1F", "price": 84, "occasion": ["party", "formal"], "description": "Bias-cut slip dress in matte satin." },
+  { "id": "dress-003", "name": "Sage Shirt Dress", "category": "dress", "shape": "dress", "color": "Sage", "colorHex": "#7C8B6F", "price": 78, "occasion": ["casual", "business"], "description": "Relaxed shirt dress with a self-tie belt." },
+
+  { "id": "outer-001", "name": "Camel Wool Coat", "category": "outerwear", "shape": "coat", "color": "Camel", "colorHex": "#B08D57", "price": 210, "occasion": ["business", "formal"], "description": "Double-faced wool coat, knee length." },
+  { "id": "outer-002", "name": "Ink Bomber Jacket", "category": "outerwear", "shape": "jacket", "color": "Ink Black", "colorHex": "#1B1A1F", "price": 128, "occasion": ["casual", "sport"], "description": "Cropped bomber in matte nylon." },
+  { "id": "outer-003", "name": "Rust Trench Coat", "category": "outerwear", "shape": "coat", "color": "Rust", "colorHex": "#A6462E", "price": 175, "occasion": ["business", "casual"], "description": "Classic trench with a storm flap." },
+
+  { "id": "shoe-001", "name": "Bone Leather Loafers", "category": "footwear", "shape": "loafer", "color": "Bone White", "colorHex": "#EDE7DD", "price": 120, "occasion": ["business", "formal"], "description": "Hand-stitched loafers in vegetable-tanned leather." },
+  { "id": "shoe-002", "name": "Ink Canvas Sneakers", "category": "footwear", "shape": "sneaker", "color": "Ink Black", "colorHex": "#1B1A1F", "price": 68, "occasion": ["casual", "sport"], "description": "Low-top sneakers on a gum sole." },
+  { "id": "shoe-003", "name": "Rust Ankle Boots", "category": "footwear", "shape": "boot", "color": "Rust", "colorHex": "#A6462E", "price": 145, "occasion": ["casual", "party"], "description": "Block-heel ankle boots in suede." },
+
+  { "id": "acc-001", "name": "Brass Hoop Earrings", "category": "accessory", "subcategory": "jewelry", "shape": "earring", "color": "Brass", "colorHex": "#B08D57", "price": 28, "occasion": ["party", "business", "casual"], "description": "Hand-hammered brass hoops." },
+  { "id": "acc-002", "name": "Woven Tote Bag", "category": "accessory", "subcategory": "bag", "shape": "bag", "color": "Sage", "colorHex": "#7C8B6F", "price": 54, "occasion": ["casual", "business"], "description": "Structured tote in woven raffia." },
+  { "id": "acc-003", "name": "Tortoise Sunglasses", "category": "accessory", "subcategory": "eyewear", "shape": "glasses", "color": "Tortoise", "colorHex": "#7A5230", "price": 42, "occasion": ["casual", "party"], "description": "Acetate frames with a tortoise finish." },
+  { "id": "acc-004", "name": "Wool Fedora", "category": "accessory", "subcategory": "hat", "shape": "hat", "color": "Charcoal", "colorHex": "#2E2C31", "price": 46, "occasion": ["business", "formal"], "description": "Felted wool fedora with a grosgrain band." },
+  { "id": "acc-005", "name": "Rust Silk Scarf", "category": "accessory", "subcategory": "scarf", "shape": "scarf", "color": "Rust", "colorHex": "#A6462E", "price": 38, "occasion": ["business", "formal", "party"], "description": "Hand-rolled silk twill scarf." },
+  { "id": "acc-006", "name": "Leather Belt", "category": "accessory", "subcategory": "belt", "shape": "belt", "color": "Ink Black", "colorHex": "#1B1A1F", "price": 32, "occasion": ["business", "casual", "formal"], "description": "Full-grain leather belt, brass buckle." },
+  { "id": "acc-007", "name": "Pearl Pendant Necklace", "category": "accessory", "subcategory": "jewelry", "shape": "necklace", "color": "Bone White", "colorHex": "#EDE7DD", "price": 64, "occasion": ["party", "formal"], "description": "Freshwater pearl on a fine gold chain." },
+  { "id": "acc-008", "name": "Canvas Crossbody", "category": "accessory", "subcategory": "bag", "shape": "bag", "color": "Indigo", "colorHex": "#3B4A6B", "price": 46, "occasion": ["casual", "sport"], "description": "Lightweight crossbody with a zip pocket." }
+]

@@ -1,0 +1,13 @@
+{
+  "name": "loom-virtual-fitting-room",
+  "version": "1.0.0",
+  "description": "Online clothing store with a virtual try-on studio and an AI accessory stylist.",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node backend/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

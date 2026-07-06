@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LOOM — Virtual Fitting Room</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <div class="logo">LOOM <span>No. 001</span></div>
+    <nav class="main-nav">
+      <button data-view="shop" class="active">Shop</button>
+      <button data-view="studio">Try-On Studio</button>
+    </nav>
+    <button class="cart-btn" id="open-cart">
+      Cart <span class="cart-count" id="cart-count">0</span>
+    </button>
+  </div>
+</header>
+
+<!-- ================= SHOP VIEW ================= -->
+<section id="view-shop">
+  <div class="container">
+    <div class="hero">
+      <div>
+        <span class="eyebrow">Fitting room, rebuilt for the screen</span>
+        <h1>Try it on<br>before it's yours.</h1>
+        <p class="lede">Build an outfit piece by piece in the Try-On Studio, watch it take shape on your own photo, and let the AI stylist pull accessories that actually match — by colour, not by guesswork.</p>
+        <div class="cta-row">
+          <button class="btn btn-primary" data-view="studio">Open Try-On Studio</button>
+          <button class="btn btn-outline" onclick="document.getElementById('view-shop').scrollIntoView()">Browse Collection</button>
+        </div>
+      </div>
+      <div class="mirror-frame">
+        <div class="mirror-silhouette" id="hero-silhouette"></div>
+      </div>
+    </div>
+
+    <div class="seam"></div>
+
+    <div class="section-head">
+      <h2>The Collection</h2>
+      <span class="count mono" id="product-count">— items</span>
+    </div>
+    <div class="filters" id="filters"></div>
+    <div class="grid" id="product-grid"></div>
+  </div>
+</section>
+
+<!-- ================= STUDIO VIEW ================= -->
+<section id="view-studio" class="hidden">
+  <div class="container">
+    <div class="section-head">
+      <h2>Try-On Studio</h2>
+      <span class="count mono">Layer garments · drag to fit</span>
+    </div>
+
+    <div class="studio">
+      <!-- garment rail -->
+      <div class="rail" id="garment-rail"></div>
+
+      <!-- canvas -->
+      <div class="canvas-wrap">
+        <div class="canvas-toolbar">
+          <label class="upload-btn">
+            Upload your photo
+            <input type="file" id="photo-input" accept="image/*" class="hidden">
+          </label>
+          <button class="upload-btn" id="use-mannequin">Use mannequin</button>
+          <button class="upload-btn hidden" id="recalibrate">Recalibrate fit</button>
+          <button class="upload-btn" id="clear-outfit">Clear outfit</button>
+        </div>
+        <p class="calib-hint" id="calib-hint"></p>
+        <canvas id="tryon-canvas" width="600" height="800"></canvas>
+        <div class="layer-controls" id="layer-controls"></div>
+      </div>
+
+      <!-- AI stylist -->
+      <div class="stylist-panel">
+        <span class="ai-tag">AI STYLE ASSISTANT</span>
+        <h4>Accessory Recommendations</h4>
+        <button class="recommend-btn" id="recommend-btn" disabled>Add a garment to get recommendations</button>
+        <div id="rec-results"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CART DRAWER ================= -->
+<div class="overlay" id="overlay"></div>
+<aside class="cart-drawer" id="cart-drawer">
+  <div class="cart-drawer-head">
+    <h3>Your Cart</h3>
+    <button class="close-btn" id="close-cart">&times;</button>
+  </div>
+  <div class="cart-items" id="cart-items"></div>
+  <div class="cart-footer">
+    <div class="total"><span>Total</span><span id="cart-total">$0</span></div>
+    <button class="btn btn-primary" style="width:100%" id="checkout-btn">Checkout</button>
+  </div>
+</aside>
+
+<div class="toast" id="toast"></div>
+
+<footer>
+  <div class="container">LOOM — a demo virtual fitting room. No real payments are processed.</div>
+</footer>
+
+<script src="js/shapes.js"></script>
+<script src="js/app.js"></script>
+<script src="js/tryon.js"></script>
+<script src="js/recommend.js"></script>
+</body>
+</html>
